@@ -2,7 +2,8 @@
 A literal credit card size cell phone system with an OS template and concept instructions for retail.
 
 # Nano64 ZC-CARD v0.2
-## Modern Analog TV Notebook
+## Modern Analog TV Notebook Influence
+## Card Computer, for use with wireless adaption.
 
 Project: N64-ZC328-VITS. Experimental engineering concept, not a validated product or payment card.
 
